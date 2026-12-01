@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health Glossary | FactCheck.Health</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ================= HEADER (same on every page) ================= -->
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="FactCheck.Health home">
+    <img src="images/logo-apple.png" alt="">
+    <span>FACTCHECK.HEALTH</span>
+  </a>
+  <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+  <label for="menu-toggle" class="menu-btn" role="button" tabindex="0" aria-label="Open menu" aria-controls="site-nav" aria-expanded="false">&#9776;</label>
+  <nav class="nav" id="site-nav" aria-label="Main">
+    <ul class="nav-links">
+      <li class="has-dropdown">
+        <a href="index.html" aria-haspopup="true">Home</a>
+        <!-- Appears the instant the mouse is over "Home" (CSS only) -->
+        <div class="dropdown">
+          <ul class="dropdown-panel">
+            <li><a href="resources.html">Trusted<br>Resources</a></li>
+            <li><a href="contact.html">Contact<br>Us</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="crisis-updates.html">Crisis<br>Updates</a></li>
+            <li><a href="health-encyclopedia.html">Health<br>Encyclopedia</a></li>
+          </ul>
+        </div>
+      </li>
+      <li><a href="myths.html">Myths</a></li>
+      <li><a href="videos.html">Videos</a></li>
+      <li><a href="submit-claim.html">Submit</a></li>
+    </ul>
+    <div class="nav-right">
+      <form class="mini-search" action="search-results.html" method="get" role="search">
+        <input type="search" name="q" placeholder="Search..." aria-label="Search">
+        <button type="submit" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#33382b" stroke-width="3.2" stroke-linecap="round"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg>
+        </button>
+      </form>
+      <a href="about.html">About</a>
+      <a href="account.html#saved" aria-label="Saved"><svg viewBox="0 0 24 24"><path d="M12 20.5s-8-4.9-8-11A4.6 4.6 0 0 1 12 6.8a4.6 4.6 0 0 1 8 2.7c0 6.1-8 11-8 11z"/></svg></a>
+      <a href="account.html" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="9.5" r="3.5"/><path d="M5.5 19c1.5-3 4-4 6.5-4s5 1 6.500 4"/></svg></a>
+    </div>
+  </nav>
+</header>
+
+<main id="main" tabindex="-1" class="page page--glossary">
+  <img class="deco clover-tr" src="images/clover-top-right.png" alt="">
+  <img class="deco clover-bl" src="images/clover-bottom-left.png" alt="">
+  <img class="deco vine" src="images/vine-ladybug.png" alt="">
+
+  <div class="wrap">
+    <header class="glossary-head">
+      <h1>Health Glossary</h1>
+      <p>A dictionary of medical and health-related Encyclopedia explained in simple language</p>
+    </header>
+
+    <ul class="letters" aria-label="Browse by letter">
+        <li><a href="#sec-a">A</a></li>
+        <li><a href="#sec-b">B</a></li>
+        <li><a href="#sec-c">C</a></li>
+        <li><a href="#sec-d">D</a></li>
+        <li><a href="#sec-e">E</a></li>
+        <li><a href="#sec-f">F</a></li>
+        <li><a href="#sec-g">G</a></li>
+        <li><a href="#sec-h">H</a></li>
+        <li><a href="#sec-i">I</a></li>
+        <li><a href="#sec-j">J</a></li>
+        <li><a href="#sec-k">K</a></li>
+        <li><a href="#sec-l">L</a></li>
+        <li><a href="#sec-m">M</a></li>
+        <li><a href="#sec-n">N</a></li>
+        <li><a href="#sec-o">O</a></li>
+        <li><a href="#sec-p">P</a></li>
+        <li><a href="#sec-q">Q</a></li>
+        <li><a href="#sec-r">R</a></li>
+        <li><a href="#sec-s">S</a></li>
+        <li><a href="#sec-t">T</a></li>
+        <li><a href="#sec-u">U</a></li>
+        <li><a href="#sec-v">V</a></li>
+        <li><a href="#sec-w">W</a></li>
+        <li><a href="#sec-x">X</a></li>
+        <li><a href="#sec-y">Y</a></li>
+        <li><a href="#sec-z">Z</a></li>
+        <li><a href="#sec-0-9">0 - 9</a></li>
+    </ul>
+
+    <form class="term-search" role="search">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15.5 15.5L22 22"/></svg>
+      <label class="sr-only" for="term-filter">Search health terms</label>
+      <input type="search" id="term-filter" placeholder="What health term are you looking for...?" autocomplete="off">
+      <span class="sr-only" id="term-count" aria-live="polite"></span>
+    </form>
+
+    <div class="glossary-panels">
+      <!-- Click a letter and its list opens (CSS :target). Typing in the search box filters every list (script.js). -->
+    <section class="letter-section" id="sec-a">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">A</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>A guide to clinical trials for cancer</li>
+            <li>A guide to help children understand cancer</li>
+            <li>A guide to herbal remedies</li>
+            <li>A1C test</li>
+            <li>Aarskog syndrome</li>
+          </ul>
+          <ul class="term-group">
+            <li>Aase syndrome</li>
+            <li>Abdomen - swollen</li>
+            <li>Abdominal aortic aneurysm</li>
+            <li>Abdominal aortic aneurysm repair - open</li>
+            <li>Abdominal aortic aneurysm repair - open - discharge</li>
+          </ul>
+          <ul class="term-group">
+            <li>Abdominal bloating</li>
+            <li>Abdominal CT scan</li>
+            <li>Abdominal exploration</li>
+            <li>Abdominal girth</li>
+            <li>Abdominal mass</li>
+          </ul>
+          <ul class="term-group">
+            <li>Abdominal MRI scan</li>
+            <li>Abdominal pain</li>
+            <li>Abdominal pain - children under age 12</li>
+            <li>Abdominal radiation - discharge</li>
+            <li>Abdominal rigidity</li>
+          </ul>
+          <ul class="term-group">
+            <li>Abdominal sounds</li>
+            <li>Abdominal tap</li>
+            <li>Abdominal thrusts</li>
+            <li>Abdominal ultrasound</li>
+            <li>Abdominal wall fat pad biopsy</li>
+          </ul>
+          <ul class="term-group">
+            <li>Abdominal wall surgery</li>
+            <li>Abdominal x-ray</li>
+            <li>Abnormal hemoglobins testing</li>
+            <li>Abnormal uterine bleeding</li>
+            <li>Abnormally dark or light skin</li>
+            <li>ABO incompatibility</li>
+          </ul>
+          <ul class="term-group">
+            <li>Abortion - medication</li>
+            <li>Abortion - procedure</li>
+            <li>Abortion - procedure - aftercare</li>
+            <li>Abscess</li>
+            <li>Abscess - abdomen or pelvis</li>
+            <li>Absence of sweating</li>
+            <li>Absence seizure</li>
+          </ul>
+          <ul class="term-group">
+            <li>Absent menstrual periods - primary</li>
+            <li>Absent menstrual periods - secondary</li>
+            <li>Absent pulmonary valve</li>
+            <li>Acanthosis nigricans</li>
+            <li>ACE blood test</li>
+            <li>ACE inhibitors</li>
+          </ul>
+          <ul class="term-group">
+            <li>Acetaminophen and codeine overdose</li>
+            <li>Acetaminophen dosing for children</li>
+            <li>Acetaminophen overdose</li>
+            <li>Acetone poisoning</li>
+            <li>Acetylcholine receptor antibody</li>
+            <li>Achalasia</li>
+          </ul>
+          <ul class="term-group">
+            <li>Aches and pains during pregnancy</li>
+            <li>Achilles tendinitis</li>
+            <li>Achilles tendon repair</li>
+            <li>Achilles tendon rupture - aftercare</li>
+            <li>Achondrogenesis</li>
+            <li>Achondroplasia</li>
+          </ul>
+          <ul class="term-group">
+            <li>Acid loading test (pH)</li>
+            <li>Acid mucopolysaccharides</li>
+            <li>Acid soldering flux poisoning</li>
+            <li>Acid-fast stain</li>
+            <li>Acidosis</li>
+          </ul>
+          <ul class="term-group">
+            <li>ACL reconstruction</li>
+            <li>ACL reconstruction - discharge</li>
+          </ul>
+          <ul class="term-group">
+            <li>Acne</li>
+            <li>Acne - self-care</li>
+            <li>Acoustic neuroma</li>
+            <li>Acoustic trauma</li>
+            <li>Acquired platelet function defect</li>
+            <li>Acrodysostosis</li>
+            <li>Acromegaly</li>
+          </ul>
+          <ul class="term-group">
+            <li>ACTH blood test</li>
+            <li>ACTH stimulation test</li>
+            <li>Actinic keratosis</li>
+            <li>Actinomycosis</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-b">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">B</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Back pain</li>
+            <li>Bacterial infection</li>
+            <li>Bipolar disorder</li>
+            <li>Blood pressure</li>
+            <li>Blood sugar test</li>
+          </ul>
+          <ul class="term-group">
+            <li>Body mass index (BMI)</li>
+            <li>Bone density test</li>
+            <li>Breast cancer screening</li>
+            <li>Bronchitis</li>
+            <li>Burns - first aid</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-c">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">C</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Calcium</li>
+            <li>Cancer</li>
+            <li>Cardiac arrest</li>
+            <li>Cataract</li>
+            <li>Chickenpox</li>
+          </ul>
+          <ul class="term-group">
+            <li>Cholesterol</li>
+            <li>Common cold</li>
+            <li>Cough</li>
+            <li>CPR</li>
+            <li>Cystitis</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-d">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">D</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Dehydration</li>
+            <li>Dengue fever</li>
+            <li>Dental cavities</li>
+            <li>Depression</li>
+            <li>Diabetes</li>
+          </ul>
+          <ul class="term-group">
+            <li>Dialysis</li>
+            <li>Diarrhea</li>
+            <li>Dizziness</li>
+            <li>Dry mouth</li>
+            <li>Dyslexia</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-e">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">E</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Ear infection</li>
+            <li>Eczema</li>
+            <li>Electrolytes</li>
+            <li>Epilepsy</li>
+            <li>Exercise and health</li>
+          </ul>
+          <ul class="term-group">
+            <li>Eye strain</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-f">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">F</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Fatigue</li>
+            <li>Fever</li>
+            <li>Fiber</li>
+            <li>First aid</li>
+            <li>Flu (influenza)</li>
+          </ul>
+          <ul class="term-group">
+            <li>Folic acid</li>
+            <li>Food allergy</li>
+            <li>Food poisoning</li>
+            <li>Fracture</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-g">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">G</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Gallstones</li>
+            <li>Gastroesophageal reflux (GERD)</li>
+            <li>Glucose</li>
+            <li>Gout</li>
+            <li>Growth in children</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-h">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">H</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Headache</li>
+            <li>Heart attack</li>
+            <li>Heart failure</li>
+            <li>Hepatitis B</li>
+            <li>High blood pressure</li>
+          </ul>
+          <ul class="term-group">
+            <li>HIV/AIDS</li>
+            <li>Hives</li>
+            <li>Hypoglycemia</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-i">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">I</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Immunization</li>
+            <li>Infection</li>
+            <li>Insomnia</li>
+            <li>Insulin</li>
+            <li>Iron deficiency anemia</li>
+          </ul>
+          <ul class="term-group">
+            <li>Irritable bowel syndrome</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-j">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">J</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Jaundice</li>
+            <li>Joint pain</li>
+            <li>Juvenile arthritis</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-k">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">K</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Kidney disease</li>
+            <li>Kidney stones</li>
+            <li>Knee pain</li>
+            <li>Kwashiorkor</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-l">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">L</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Lactose intolerance</li>
+            <li>Leptospirosis</li>
+            <li>Liver disease</li>
+            <li>Low blood pressure</li>
+            <li>Lung cancer</li>
+          </ul>
+          <ul class="term-group">
+            <li>Lupus</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-m">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">M</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Malaria</li>
+            <li>Malnutrition</li>
+            <li>Measles</li>
+            <li>Menstrual cramps</li>
+            <li>Migraine</li>
+          </ul>
+          <ul class="term-group">
+            <li>Mumps</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-n">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">N</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Nausea</li>
+            <li>Norovirus</li>
+            <li>Nosebleed</li>
+            <li>Nutrition labels</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-o">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">O</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Obesity</li>
+            <li>Oral rehydration solution</li>
+            <li>Osteoporosis</li>
+            <li>Overdose</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-p">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">P</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Pneumonia</li>
+            <li>Polio</li>
+            <li>Pregnancy care</li>
+            <li>Prenatal vitamins</li>
+            <li>Psoriasis</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-q">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">Q</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Q fever</li>
+            <li>Quarantine</li>
+            <li>Quitting smoking</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-r">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">R</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Rabies</li>
+            <li>Rash</li>
+            <li>Respiratory infection</li>
+            <li>Rheumatic fever</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-s">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">S</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Seizure</li>
+            <li>Shingles</li>
+            <li>Sleep apnea</li>
+            <li>Sore throat</li>
+            <li>Stroke</li>
+          </ul>
+          <ul class="term-group">
+            <li>Sunburn</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-t">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">T</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Tetanus</li>
+            <li>Tonsillitis</li>
+            <li>Tuberculosis</li>
+            <li>Type 1 diabetes</li>
+            <li>Type 2 diabetes</li>
+          </ul>
+          <ul class="term-group">
+            <li>Typhoid fever</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-u">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">U</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Ulcer</li>
+            <li>Ultrasound</li>
+            <li>Urinary tract infection</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-v">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">V</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Vaccines</li>
+            <li>Varicose veins</li>
+            <li>Vertigo</li>
+            <li>Vitamin C</li>
+            <li>Vitamin D</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-w">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">W</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Warts</li>
+            <li>Wheezing</li>
+            <li>Whooping cough</li>
+            <li>Wound care</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-x">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">X</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>X-ray</li>
+            <li>Xerostomia (dry mouth)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-y">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">Y</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Yellow fever</li>
+            <li>Yoga and health</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-z">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">Z</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>Zika virus</li>
+            <li>Zinc</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <section class="letter-section" id="sec-0-9">
+      <h2 class="letter-head">Medical Encyclopedia : <span class="letter-badge">0-9</span></h2>
+      <div class="term-card">
+        <div class="term-cols">
+          <ul class="term-group">
+            <li>1,25-dihydroxyvitamin D test</li>
+            <li>17-hydroxyprogesterone test</li>
+            <li>24-hour urine collection</li>
+            <li>5-HIAA test</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+      <!-- Shown until a letter is clicked -->
+      <section class="notice-card" id="notice">
+        <p>The information provided herein should not be used during any medical emergency or for the diagnosis or treatment of any medical condition. A licensed medical professional should be consulted for diagnosis and treatment of any and all medical conditions. Links to other sites are provided for information only -- they do not constitute endorsements of those other sites. No warranty of any kind, either expressed or implied, is made as to the accuracy, reliability, timeliness, or correctness of any translations made by a third-party service of the information provided herein into any other language.</p>
+        <p>All content on this site including text, images, graphics, audio, video, data, metadata, and compilations is protected by copyright and other intellectual property laws. You may view the content for personal, noncommercial use. Any other use requires prior written consent from Ebix. You may not copy, reproduce, distribute, transmit, display, publish, reverse-engineer, adapt, modify, store beyond ordinary browser caching, index, mine, scrape, or create derivative works from this content. You may not use automated tools to access or extract content, including to create embeddings, vectors, datasets, or indexes for retrieval systems. Use of any content for training, fine-tuning, calibrating, testing, evaluating, or improving AI systems of any kind is prohibited without express written consent. This includes large language models, machine learning models, neural networks, generative systems, retrieval-augmented systems, and any software that ingests content to produce outputs. Any unauthorized use of the content including AI-related use is a violation of our rights and may result in legal action, damages, and statutory penalties to the fullest extent permitted by law. Ebix reserves the right to enforce its rights through legal, technological, and contractual measures.</p>
+      </section>
+    </div>
+  </div>
+</main>
+
+<!-- ================= FOOTER (same on every page) ================= -->
+<footer class="site-footer">
+  <nav class="footer-nav" aria-label="Footer">
+    <a href="about.html">About Us</a>
+    <span aria-hidden="true">|</span>
+    <a href="contact.html">Contact</a>
+    <span aria-hidden="true">|</span>
+    <a href="references.html">Sources</a>
+    <span aria-hidden="true">|</span>
+    <a href="articles.html">Articles</a>
+    <span aria-hidden="true">|</span>
+    <a href="references.html#credits">Image &amp; Video Credits</a>
+  </nav>
+  <div class="a11y-tools" role="group" aria-label="Text size">
+    <span>Text size:</span>
+    <button type="button" data-size="md" aria-pressed="true" aria-label="Normal text size">A</button>
+    <button type="button" data-size="lg" aria-pressed="false" aria-label="Large text size">A+</button>
+    <button type="button" data-size="xl" aria-pressed="false" aria-label="Extra large text size">A++</button>
+  </div>
+  <p class="copyright">© 2026 Factcheck.health , Dumaguing Aaron Mark. All rights reserved.</p>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
